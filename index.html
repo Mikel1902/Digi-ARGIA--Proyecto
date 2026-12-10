@@ -3,34 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ARGIA Instalación Conectada</title>
-  <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
+  <title>ARGIA | Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
-  <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+<body class="min-h-screen flex flex-col">
+  <header class="cabecera">
+    <div class="contenedor barra-cabecera">
+      <a href="index.html" class="marca">ARGIA <span>Instalación Conectada</span></a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+      <nav id="menu-principal" class="menu" aria-label="Menú principal">
+        <a class="activo" href="index.html">Inicio</a>
+        <a href="nube.html">La nube</a>
+        <a href="partes.html">Partes</a>
+        <a href="instalacion-conectada.html">Instalación conectada</a>
+        <a href="tecnologias.html">Tecnologías</a>
+        <a href="propuesta.html">Propuesta</a>
+      </nav>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Instalaciones eléctricas desde 2001</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido a la instalación conectada de ARGIA</h1>
-    <p class="mt-4 text-xl font-semibold text-amber-600">Hola majo</p>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a una empresa instaladora:
-      partes de intervención digitales, cuadros eléctricos conectados y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main class="flex-1">
+    <section class="hero">
+      <div class="contenedor hero-grid">
+        <div>
+          <p class="etiqueta">Instalaciones eléctricas desde 2001</p>
+          <h1>La electricidad sigue viva. <span class="texto-exotico">ARGIA la conecta.</span></h1>
+          <p class="lead">
+            Somos una empresa instaladora y mantenedora de Bizkaia. Diseñamos y mantenemos instalaciones
+            seguras en hogares, comercios y empresas, con un nuevo servicio de mantenimiento conectado.
+          </p>
+          <div class="acciones">
+            <a class="boton boton-principal" href="#servicios">Ver servicios</a>
+            <a class="boton boton-secundario" href="nube.html">Descubrir la nube</a>
+          </div>
+        </div>
+
+        <div class="cuadro-ilustrado" aria-label="Esquema de un cuadro eléctrico conectado">
+          <div class="cuadro-cabecera">
+            <span>ARGIA / CGBT</span>
+            <span class="estado-online">● En línea</span>
+          </div>
+          <div class="monitor">
+            <div class="onda"></div>
+            <div class="sensores">
+              <div class="sensor">Tensión</div>
+              <div class="sensor">Corriente</div>
+              <div class="sensor">56 °C</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Qué hacemos</h2>
+        <div class="rejilla-servicios">
+          <article class="tarjeta">
+            <div class="numero">01</div>
+            <h3>Instalaciones eléctricas</h3>
+            <p>Viviendas, comercios, naves industriales, iluminación LED y puntos de recarga.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="numero">02</div>
+            <h3>Mantenimiento y averías</h3>
+            <p>Revisión de cuadros, protecciones, reparaciones y certificados de instalación.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="numero">03</div>
+            <h3>Mantenimiento conectado</h3>
+            <p>Medimos tensión, corriente, potencia y temperatura para detectar problemas antes de una avería.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Nuestros clientes</h2>
+        <div id="lista-clientes" class="rejilla-clientes">
+          <p>Cargando clientes…</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
-    ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <span>ARGIA Instalaciones Eléctricas S.L.</span>
+      <span>Empresa ficticia con fines educativos</span>
+    </div>
   </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/clientes.js"></script>
 </body>
 </html>

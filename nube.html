@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La nube en ARGIA | ARGIA</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="cabecera">
+    <div class="contenedor barra-cabecera">
+      <a href="index.html" class="marca">ARGIA <span>Instalación Conectada</span></a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+      <nav id="menu-principal" class="menu" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a class="activo" href="nube.html">La nube</a>
+        <a href="partes.html">Partes</a>
+        <a href="instalacion-conectada.html">Instalación conectada</a>
+        <a href="tecnologias.html">Tecnologías</a>
+        <a href="propuesta.html">Propuesta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <p class="etiqueta">Conceptos digitales</p>
+        <h1>La nube en ARGIA</h1>
+        <p class="texto-cabecera">
+          La nube permite guardar datos y usar programas a través de Internet, sin tener todos los equipos en la oficina.
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">¿Qué es la nube?</h2>
+        <p class="lead">
+          Es como la red eléctrica: en casa no tenemos una central eléctrica, sino que usamos la energía
+          suministrada por una empresa. En la nube ocurre algo parecido: los datos del cuadro viajan por Internet
+          y se procesan en servidores que alquila o gestiona un proveedor.
+        </p>
+
+        <div class="esquema-nube" aria-label="Esquema de datos desde el cuadro hasta la oficina">
+          <div class="nodo-esquema">Cuadro eléctrico<br>+ analizador</div>
+          <div class="flecha-esquema">→</div>
+          <div class="nodo-esquema proveedor">Servicios en la nube</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">IaaS, PaaS y SaaS</h2>
+        <div class="rejilla-tarjetas">
+          <article class="tarjeta">
+            <div class="numero">I</div>
+            <h3>IaaS · Infraestructura</h3>
+            <p>
+              Es como alquilar la acometida y el cuadro. El proveedor da servidores y red,
+              y ARGIA instala y configura lo demás. Ejemplo: una máquina virtual en la nube.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <div class="numero">P</div>
+            <h3>PaaS · Plataforma</h3>
+            <p>
+              Es como tener la instalación hecha con enchufes. Solo conectamos nuestro código.
+              Ejemplo: GitHub Pages sirve directamente una página web sin gestionar un servidor.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <div class="numero">S</div>
+            <h3>SaaS · Software</h3>
+            <p>
+              Es como encender una luz con el interruptor: usamos el servicio desde el navegador.
+              Ejemplo: Google Forms recoge los partes sin que ARGIA instale el formulario.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Servicios usados en el proyecto</h2>
+        <div class="tabla-contenedor">
+          <table>
+            <thead>
+              <tr>
+                <th>Servicio</th>
+                <th>Para qué lo usamos</th>
+                <th>Modelo</th>
+                <th>Precio</th>
+                <th>Qué pasa si falla</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GitHub</strong></td>
+                <td>Guardar el código, llevar cambios y colaborar.</td>
+                <td><span class="modelo saas">SaaS</span></td>
+                <td>Hay plan gratuito; el plan de pago añade funciones.</td>
+                <td>No podemos editar o descargar el proyecto hasta que vuelva.</td>
+              </tr>
+              <tr>
+                <td><strong>GitHub Pages</strong></td>
+                <td>Publicar la web estática de ARGIA.</td>
+                <td><span class="modelo">PaaS</span></td>
+                <td>Gratuito para repositorios públicos.</td>
+                <td>La web dejaría de estar disponible en Internet.</td>
+              </tr>
+              <tr>
+                <td><strong>Codespaces</strong></td>
+                <td>Programar y probar la web desde un entorno en la nube.</td>
+                <td><span class="modelo">PaaS</span></td>
+                <td>Tiempo gratuito limitado según la cuenta; después puede ser de pago.</td>
+                <td>Se puede seguir trabajando con un editor local si tenemos una copia.</td>
+              </tr>
+              <tr>
+                <td><strong>GitHub Copilot</strong></td>
+                <td>Ayudar a crear, explicar y revisar código.</td>
+                <td><span class="modelo saas">SaaS</span></td>
+                <td>Servicio de suscripción; también puede haber pruebas gratuitas.</td>
+                <td>El proyecto puede continuar, pero el alumno debe escribir y revisar el código sin ayuda.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Forms</strong></td>
+                <td>Registrar digitalmente los partes de intervención.</td>
+                <td><span class="modelo saas">SaaS</span></td>
+                <td>Gratuito con una cuenta de Google.</td>
+                <td>El técnico no podría enviar partes nuevos y usaría un procedimiento temporal en papel.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Sheets</strong></td>
+                <td>Recibir y consultar los datos de los formularios.</td>
+                <td><span class="modelo saas">SaaS</span></td>
+                <td>Gratuito con una cuenta de Google.</td>
+                <td>No se podrían consultar ni actualizar partes hasta recuperar el servicio.</td>
+              </tr>
+              <tr>
+                <td><strong>Plataforma del analizador</strong></td>
+                <td>Recibir datos de tensión, potencia, corriente y temperatura.</td>
+                <td><span class="modelo saas">SaaS</span></td>
+                <td>Generalmente de pago según dispositivo y suscripción.</td>
+                <td>Dejarían de llegar datos en tiempo real; se usarían registros locales o lecturas manuales.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-suave">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Ventajas e inconvenientes para ARGIA</h2>
+        <div class="rejilla-2">
+          <article class="tarjeta">
+            <h3>Ventajas</h3>
+            <ul class="lista-pros">
+              <li>Los técnicos y la oficina pueden consultar información desde cualquier lugar con Internet.</li>
+              <li>No hace falta comprar servidores propios para guardar partes y datos.</li>
+              <li>Las copias y las actualizaciones pueden hacerse de forma automática por el proveedor.</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Inconvenientes</h3>
+            <ul class="lista-pros lista-contras">
+              <li>ARGIA depende de Internet y de que el proveedor siga funcionando.</li>
+              <li>Los datos se almacenan fuera de la empresa y deben protegerse y gestionarse correctamente.</li>
+              <li>Los servicios pueden tener costes, límites o cambios en sus condiciones.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <span>ARGIA Instalaciones Eléctricas S.L.</span>
+      <span>Empresa ficticia con fines educativos</span>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
