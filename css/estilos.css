@@ -507,6 +507,11 @@ body.pagina-vacia {
   font-weight: 900;
 }
 
+.piloto-etiqueta.sin-monitorizacion {
+  color: #64708a;
+  background: #edf1f7;
+}
+
 .cargando {
   grid-column: 1 / -1;
   color: var(--gris);

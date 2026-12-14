@@ -25,7 +25,9 @@ if (listaClientes) {
             "<span>" + cliente.municipio + "</span>" +
             "<span>" + cliente.potencia_contratada_kw + " kW</span>" +
           "</div>" +
-          (piloto ? "<span class=\"piloto-etiqueta\">Proyecto piloto</span>" : "");
+          (piloto
+            ? "<span class=\"piloto-etiqueta\">Proyecto piloto · monitorizado</span>"
+            : "<span class=\"piloto-etiqueta sin-monitorizacion\">Sin monitorización</span>");
 
         listaClientes.appendChild(tarjeta);
       });
