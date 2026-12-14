@@ -25,8 +25,160 @@
     </div>
   </header>
 
-  <main class="contenido-vacio">
-    <h1>La nube</h1>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube">
+      <div class="contenedor">
+        <p class="etiqueta">Conceptos digitales</p>
+        <h1>La nube en ARGIA</h1>
+        <p>Cómo usamos Internet para guardar datos, publicar la web y supervisar las instalaciones eléctricas.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Qué es la nube</p>
+          <h2>Servicios que llegan por Internet</h2>
+        </div>
+        <p class="introduccion-nube">
+          La nube es un conjunto de equipos y programas que están en otros lugares y se usan a través de Internet.
+          Para ARGIA es parecido a la red eléctrica: no hace falta fabricar la energía ni tener una central propia.
+          El cuadro eléctrico envía sus datos al proveedor y nosotros los consultamos cuando los necesitamos.
+        </p>
+
+        <div class="esquema-nube" aria-label="Esquema desde el cuadro eléctrico hasta ARGIA">
+          <div class="nodo-nube">Cuadro eléctrico<br>+ analizador</div>
+          <div class="flecha-nube" aria-hidden="true">→</div>
+          <div class="nodo-nube proveedor">Servicio en la nube<br>+ datos disponibles</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Modelos de servicio</p>
+          <h2>IaaS, PaaS y SaaS</h2>
+        </div>
+        <div class="rejilla-modelos">
+          <article class="tarjeta tarjeta-modelo">
+            <div class="modelo-inicial">I</div>
+            <h3>IaaS · Infraestructura</h3>
+            <p>Es como alquilar la acometida y el cuadro. El proveedor entrega la infraestructura y tú haces la instalación. Ejemplo: una máquina virtual para alojar servicios.</p>
+          </article>
+          <article class="tarjeta tarjeta-modelo">
+            <div class="modelo-inicial">P</div>
+            <h3>PaaS · Plataforma</h3>
+            <p>Es como tener la instalación hecha con enchufes. Solo conectamos nuestro código. Ejemplo: GitHub Pages publica la web sin que configuremos un servidor.</p>
+          </article>
+          <article class="tarjeta tarjeta-modelo">
+            <div class="modelo-inicial">S</div>
+            <h3>SaaS · Software</h3>
+            <p>Es como encender la luz con el interruptor: usamos el programa desde el navegador. Ejemplo: Google Forms recoge los partes de intervención.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Herramientas del proyecto</p>
+          <h2>Servicios que usamos</h2>
+        </div>
+        <div class="tabla-contenedor">
+          <table class="tabla-servicios">
+            <thead>
+              <tr>
+                <th>Servicio</th>
+                <th>Para qué lo usamos</th>
+                <th>Modelo</th>
+                <th>Precio</th>
+                <th>Qué pasa si falla</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GitHub</strong></td>
+                <td>Guardar el código, revisar cambios y trabajar en equipo.</td>
+                <td><span class="etiqueta-modelo saas">SaaS</span></td>
+                <td>Plan gratuito disponible; algunos planes profesionales son de pago.</td>
+                <td>No podríamos consultar o guardar nuevas versiones hasta recuperar el servicio.</td>
+              </tr>
+              <tr>
+                <td><strong>GitHub Pages</strong></td>
+                <td>Publicar la web estática de ARGIA en Internet.</td>
+                <td><span class="etiqueta-modelo">PaaS</span></td>
+                <td>Gratuito para repositorios públicos.</td>
+                <td>La web dejaría de estar disponible en Internet.</td>
+              </tr>
+              <tr>
+                <td><strong>Codespaces</strong></td>
+                <td>Programar y probar la web desde un entorno preparado en la nube.</td>
+                <td><span class="etiqueta-modelo">PaaS</span></td>
+                <td>Incluye uso gratuito limitado; el consumo adicional puede ser de pago.</td>
+                <td>Podríamos continuar desde otro equipo con una copia local del proyecto.</td>
+              </tr>
+              <tr>
+                <td><strong>GitHub Copilot</strong></td>
+                <td>Ayudar a escribir código, explicar conceptos y revisar resultados.</td>
+                <td><span class="etiqueta-modelo saas">SaaS</span></td>
+                <td>Servicio de suscripción; puede haber periodos de prueba.</td>
+                <td>Podríamos seguir programando sin sugerencias automáticas.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Forms</strong></td>
+                <td>Crear un formulario para registrar los partes de intervención.</td>
+                <td><span class="etiqueta-modelo saas">SaaS</span></td>
+                <td>Gratuito con una cuenta de Google.</td>
+                <td>Los técnicos no podrían enviar nuevos partes hasta que vuelva el servicio.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Sheets</strong></td>
+                <td>Recibir y consultar los datos enviados por los formularios.</td>
+                <td><span class="etiqueta-modelo saas">SaaS</span></td>
+                <td>Gratuito con una cuenta de Google.</td>
+                <td>No se podrían consultar ni actualizar partes en línea temporalmente.</td>
+              </tr>
+              <tr>
+                <td><strong>Plataforma del analizador</strong></td>
+                <td>Recibir medidas de tensión, corrientes, potencia, energía y temperatura.</td>
+                <td><span class="etiqueta-modelo saas">SaaS</span></td>
+                <td>Normalmente de pago según el dispositivo y la suscripción.</td>
+                <td>Dejarían de llegar datos en tiempo real; se usarían registros locales o mediciones manuales.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Evaluación para ARGIA</p>
+          <h2>Ventajas e inconvenientes</h2>
+        </div>
+        <div class="rejilla-modelos">
+          <article class="tarjeta">
+            <h3>Ventajas</h3>
+            <ul class="lista-nube">
+              <li>Acceso a datos y documentos desde la oficina o durante una visita al cliente.</li>
+              <li>No hace falta comprar y mantener servidores propios para todos los servicios.</li>
+              <li>El proveedor puede realizar copias y actualizar los sistemas automáticamente.</li>
+            </ul>
+          </article>
+          <article class="tarjeta">
+            <h3>Inconvenientes</h3>
+            <ul class="lista-nube inconvenientes">
+              <li>ARGIA depende de una conexión a Internet estable.</li>
+              <li>Los datos quedan fuera de la empresa y deben protegerse con cuidado.</li>
+              <li>Las suscripciones, límites o condiciones pueden cambiar y generar costes.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">

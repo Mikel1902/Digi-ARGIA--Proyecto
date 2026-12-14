@@ -536,6 +536,205 @@ body.pagina-vacia {
   color: #9faacf;
 }
 
+.pagina-contenido {
+  flex: 1;
+}
+
+.cabecera-nube {
+  overflow: hidden;
+  border-bottom: 1px solid var(--borde);
+  background:
+    radial-gradient(circle at 85% 20%, rgba(37, 214, 200, 0.14), transparent 22rem),
+    linear-gradient(135deg, #ffffff 50%, #f2f5ff 100%);
+  padding-block: 54px;
+}
+
+.cabecera-nube h1 {
+  max-width: 800px;
+  margin: 12px 0 16px;
+  color: var(--azul);
+  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.cabecera-nube p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--gris);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.bloque-nube {
+  padding-block: 64px;
+}
+
+.bloque-nube-suave {
+  border-block: 1px solid var(--borde);
+  background: var(--fondo-suave);
+}
+
+.introduccion-nube {
+  max-width: 760px;
+  color: var(--gris);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.esquema-nube {
+  max-width: 820px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  margin: 30px auto 0;
+  padding: 22px;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(21, 30, 67, 0.06);
+}
+
+.nodo-nube {
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf0ff;
+  color: var(--azul);
+  text-align: center;
+  font-weight: 900;
+  line-height: 1.45;
+  padding: 16px;
+}
+
+.nodo-nube.proveedor {
+  background: #e1f8f5;
+  color: #18796f;
+}
+
+.flecha-nube {
+  color: var(--azul-brillante);
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.rejilla-modelos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.tarjeta-modelo {
+  min-height: 220px;
+}
+
+.modelo-inicial {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--azul-brillante);
+  font-weight: 900;
+}
+
+.tarjeta-modelo:nth-child(2) .modelo-inicial {
+  background: #168276;
+}
+
+.tarjeta-modelo:nth-child(3) .modelo-inicial {
+  background: var(--coral);
+}
+
+.tabla-contenedor {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.tabla-servicios {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.tabla-servicios th,
+.tabla-servicios td {
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--borde);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.tabla-servicios th {
+  color: #ffffff;
+  background: var(--azul);
+  white-space: nowrap;
+}
+
+.tabla-servicios tr:last-child td {
+  border-bottom: 0;
+}
+
+.etiqueta-modelo {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: #3551b8;
+  background: #edf0ff;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.etiqueta-modelo.saas {
+  color: #b44c34;
+  background: #fff0ea;
+}
+
+.lista-nube {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.lista-nube li {
+  border: 1px solid #d7e5e3;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 14px 14px 14px 42px;
+  position: relative;
+  line-height: 1.55;
+}
+
+.lista-nube li::before {
+  content: "+";
+  position: absolute;
+  left: 16px;
+  color: #168276;
+  font-weight: 900;
+  font-size: 1.1rem;
+}
+
+.lista-nube.inconvenientes li {
+  border-color: #f1d7ce;
+  background: #fffaf8;
+}
+
+.lista-nube.inconvenientes li::before {
+  content: "-";
+  color: #b44c34;
+}
+
 @media (max-width: 900px) {
   .menu {
     display: none;
@@ -580,6 +779,10 @@ body.pagina-vacia {
   .rejilla-servicios,
   .rejilla-clientes {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rejilla-modelos {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -641,6 +844,19 @@ body.pagina-vacia {
   .rejilla-servicios,
   .rejilla-clientes {
     grid-template-columns: 1fr;
+  }
+
+  .esquema-nube {
+    grid-template-columns: 1fr;
+  }
+
+  .flecha-nube {
+    transform: rotate(90deg);
+    text-align: center;
+  }
+
+  .bloque-nube {
+    padding-block: 48px;
   }
 
   .pie-contenido {
