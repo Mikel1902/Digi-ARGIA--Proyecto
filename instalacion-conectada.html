@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Instalación conectada | ARGIA</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="./css/estilos.css?v=2">
 </head>
 <body class="pagina-vacia">
   <header class="cabecera">
@@ -25,8 +25,122 @@
     </div>
   </header>
 
-  <main class="contenido-vacio">
-    <h1>Instalación conectada</h1>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube">
+      <div class="contenedor">
+        <p class="etiqueta">IoT en la panadería</p>
+        <h1>Instalación conectada</h1>
+        <p>Datos reales de los cuadros CGBT y CS-FRIO de Panadería Industrial Gorbeia.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Medidas del analizador</p>
+          <h2>Cuadro y periodo</h2>
+        </div>
+        <div class="controles">
+          <label class="campo">Cuadro
+            <select id="selector-cuadro"><option>CGBT</option><option>CS-FRIO</option></select>
+          </label>
+          <label class="campo">Desde
+            <input id="fecha-desde" type="date" value="2026-10-19" min="2026-10-05" max="2026-11-15">
+          </label>
+          <label class="campo">Hasta
+            <input id="fecha-hasta" type="date" value="2026-11-03" min="2026-10-05" max="2026-11-15">
+          </label>
+          <button id="aplicar-filtro" class="boton-pequeno" type="button">Aplicar</button>
+        </div>
+        <p id="mensaje-datos" class="mensaje" style="display:none"></p>
+
+        <div class="rejilla-estadisticas">
+          <article class="estadistica"><span>Temperatura máxima</span><strong id="dato-temperatura">—</strong></article>
+          <article class="estadistica"><span>Energía del periodo</span><strong id="dato-energia">—</strong></article>
+          <article class="estadistica"><span>Potencia máxima</span><strong id="dato-potencia">—</strong></article>
+          <article class="estadistica"><span>Factor de potencia medio</span><strong id="dato-factor">—</strong></article>
+        </div>
+        <div id="semaforo" class="semaforo"><span class="semaforo-bola"></span><span>Semáforo en espera</span></div>
+
+        <div class="rejilla-dos" style="margin-top:20px">
+          <div>
+            <h3>Temperatura máxima por hora</h3>
+            <div class="grafico-contenedor"><canvas id="grafico-temperatura"></canvas></div>
+          </div>
+          <div>
+            <h3>Potencia máxima por hora</h3>
+            <div class="grafico-contenedor"><canvas id="grafico-potencia"></canvas></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Sistema IoT</p>
+          <h2>Cómo llegan los datos a ARGIA</h2>
+        </div>
+        <div class="esquema-nube">
+          <div class="nodo-nube">Sensor y analizador<br>temperatura, tensión y corriente</div>
+          <div class="flecha-nube">→</div>
+          <div class="nodo-nube proveedor">Conectividad<br>nube y aplicación web</div>
+        </div>
+        <div class="rejilla-tres" style="margin-top:18px">
+          <article class="tarjeta"><h3>Sensor</h3><p>El analizador mide corriente, tensión y energía; una sonda mide el borne más caliente.</p></article>
+          <article class="tarjeta"><h3>Conectividad</h3><p>Envía paquetes de datos cada 15 minutos. La Internet actúa como carretera de comunicación.</p></article>
+          <article class="tarjeta"><h3>Edge y nube</h3><p>El equipo calcula potencia y energía. La nube guarda el histórico y esta aplicación lo muestra.</p></article>
+        </div>
+        <p class="introduccion-nube" style="margin-top:18px">Por eso un borne flojo puede calentarse: al aumentar la resistencia de contacto, P = I² · R produce más calor. Si se actúa con datos y termografía, pasamos de mantenimiento correctivo a predictivo.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Gran pregunta</p>
+          <h2>Análisis de la avería del CS-FRIO</h2>
+        </div>
+        <div class="rejilla-dos">
+          <article class="tarjeta">
+            <h3>Antes de la avería</h3>
+            <p><strong>28/10/2026:</strong> la temperatura máxima diaria pasó de 50 °C. <strong>01/11/2026:</strong> pasó de 70 °C. Se podía haber avisado al menos <strong>6 días antes</strong> de la avería del 03/11.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Fase y sin frío</h3>
+            <p>A las 15:15 del 3 de noviembre, L1 tenía 18,9 A, L2 estaba en 0 A y L3 tenía 19,1 A. Coincide con el parte: sustitución del borne y cable de L2. La potencia cayó a cero a las 15:30 del 03/11 y volvió a las 10:45 del 04/11: casi <strong>19,5 horas</strong> sin frío.</p>
+          </article>
+        </div>
+        <p class="introduccion-nube" style="margin-top:18px"><strong>Conclusión:</strong> antes se hacía mantenimiento correctivo y ahora proponemos mantenimiento predictivo: aviso automático amarillo a 50 °C y rojo a 70 °C, con revisión del reapriete y termografía.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Factura eléctrica</p>
+          <h2>Por qué puede pagar de más</h2>
+        </div>
+        <div class="rejilla-tres">
+          <article class="tarjeta"><h3>Picos de potencia</h3><p>El CGBT superó los 80 kW en 13 registros de 15 minutos. La mayoría aparecen a las 04:00–04:30, al arrancar producción. Solución: escalonar hornos y amasadoras.</p></article>
+          <article class="tarjeta"><h3>Factor de potencia</h3><p>El factor medio de CGBT es <strong>0,844</strong>, por debajo de 0,95. Es recomendable revisar la carga de motores y instalar batería de condensadores bien dimensionada.</p></article>
+          <article class="tarjeta"><h3>Consumo y vacío</h3><p>Los domingos consumen aproximadamente 286–318 kWh. Aunque no hay producción, pueden quedar iluminación, frío y equipos de espera. Proponemos temporizadores y desconexión segura.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Propuesta de alerta</p>
+          <h2>Respuesta rápida a una anomalía</h2>
+        </div>
+        <div class="rejilla-dos">
+          <article class="tarjeta"><h3>Umbrales</h3><p>Amarillo a 50 °C: programar reapriete y termografía. Rojo a 70 °C: avisar inmediatamente e intervenir. Potencia por encima de 80 kW: informar al responsable de producción.</p></article>
+          <article class="tarjeta"><h3>A quién avisar</h3><p>Primero al técnico de mantenimiento por la plataforma o SMS; después al encargado de planta y a la oficina. Registrar el aviso, la intervención y el cierre del incidente.</p></article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
@@ -40,5 +154,8 @@
   </footer>
 
   <script src="js/menu.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/instalacion.js"></script>
 </body>
 </html>
