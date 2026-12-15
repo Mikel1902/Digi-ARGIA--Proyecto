@@ -7,11 +7,7 @@
 |---|---|
 | **Autor/a** |Ibon Merino|
 | **Web publicada** | https://imerino-sd.github.io/digi-argia-gm/ |
-| **Mis tecnologías (Sprint 4)** | _..._ |
-
-
-
-HOLA MAJO
+| **Mis tecnologías (Sprint 4)** | IoT y ciberseguridad |
 
 
 ## La nube en mi vida (Sprint 0)
@@ -20,15 +16,17 @@ HOLA MAJO
 | | |
 
 ## Qué tiene mi web
-- [ ] Portada y clientes
-- [ ] La nube en ARGIA
-- [ ] Partes de intervención (formulario + QR + tabla)
-- [ ] Instalación conectada (gráficos del analizador + análisis de la avería y de la factura)
-- [ ] Tecnologías habilitadoras
-- [ ] Propuesta de digitalización
+- [x] Portada y clientes
+- [x] La nube en ARGIA
+- [x] Partes de intervención (demo local + QR + tabla)
+- [x] Instalación conectada (gráficos del analizador + análisis de la avería y de la factura)
+- [x] Tecnologías habilitadoras
+- [x] Propuesta de digitalización
 
 ## Lo más importante que he aprendido
-_3–5 frases al final del trimestre._
+He aprendido que un analizador puede anticipar una avería si se vigilan la temperatura y las corrientes.
+También he entendido que la nube sirve para compartir datos, pero necesita permisos y ciberseguridad.
+Ahora puedo explicar por qué conviene empezar por IoT y automatizar partes antes de invertir en tecnologías más complejas.
 
 ## Proceso
 - Diario de prompts: [`docs/diario-de-prompts.xlsx`](docs/diario-de-prompts.xlsx)

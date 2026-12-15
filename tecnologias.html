@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tecnologías | ARGIA</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="./css/estilos.css?v=2">
 </head>
 <body class="pagina-vacia">
   <header class="cabecera">
@@ -25,8 +25,52 @@
     </div>
   </header>
 
-  <main class="contenido-vacio">
-    <h1>Tecnologías</h1>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube">
+      <div class="contenedor">
+        <p class="etiqueta">Industria 4.0</p>
+        <h1>Tecnologías habilitadoras</h1>
+        <p>Diez tecnologías aplicadas a las instalaciones eléctricas y al trabajo de ARGIA.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>10 tecnologías</p><h2>El mapa digital para la empresa</h2></div>
+        <div class="rejilla-tres">
+          <article id="iot" class="tarjeta tarjeta-tecnologia"><span class="numero">01</span><h3>Internet de las Cosas</h3><p>Analizadores, contadores y sensores conectados a la nube.</p><a href="tecnologias/iot.html">Abrir ficha completa →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">02</span><h3>Computación en la nube</h3><p>Plataformas para datos de energía y paneles fotovoltaicos.</p><a href="#auditoria">Ver aplicación en ARGIA →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">03</span><h3>Big data y analítica</h3><p>Curvas de carga y detección de consumos anómalos.</p><a href="instalacion-conectada.html">Ver datos de la panadería →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">04</span><h3>Inteligencia artificial</h3><p>Predicción de averías y apoyo a la revisión de termografías.</p><a href="propuesta.html">Ver propuesta →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">05</span><h3>Robótica y automatización</h3><p>PLC, sensores y automatismos para proteger y controlar cargas.</p><a href="#auditoria">Ver auditoría del taller →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">06</span><h3>Fabricación aditiva</h3><p>Soportes, cajas y adaptadores fabricados por impresión 3D.</p><a href="#auditoria">Aplicación posible →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">07</span><h3>Realidad aumentada y virtual</h3><p>Formación con riesgos y visualización de cableado existente.</p><a href="#auditoria">Aplicación posible →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">08</span><h3>Gemelo digital y BIM</h3><p>Modelo 3D de cuadros y recorridos para mantener una instalación.</p><a href="propuesta.html">Ver propuesta →</a></article>
+          <article id="ciberseguridad" class="tarjeta tarjeta-tecnologia"><span class="numero">09</span><h3>Ciberseguridad</h3><p>Protección de sensores, inversores, cargadores y cuentas cloud.</p><a href="tecnologias/ciberseguridad.html">Abrir ficha completa →</a></article>
+          <article class="tarjeta tarjeta-tecnologia"><span class="numero">10</span><h3>Blockchain</h3><p>Trazabilidad de certificados y origen de la energía renovable.</p><a href="propuesta.html">Aplicación a comunidades →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="auditoria" class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Auditoría del taller</p><h2>Tecnologías habilitadoras disponibles</h2></div>
+        <div class="tabla-contenedor">
+          <table class="tabla-servicios">
+            <thead><tr><th>Equipo o software</th><th>Tecnología</th><th>Uso formativo</th><th>Propuesta de mejora</th></tr></thead>
+            <tbody>
+              <tr><td>Entrenador domótico / KNX</td><td>IoT y automatización</td><td>Programar escenas de iluminación y persianas</td><td>Medir consumos y documentar escenas</td></tr>
+              <tr><td>PLC formativo</td><td>Automatización</td><td>Entradas, salidas y secuencias</td><td>Conectar una supervisión básica</td></tr>
+              <tr><td>Analizador de redes</td><td>IoT y big data</td><td>Medir tensión, corrientes y factor de potencia</td><td>Guardar y comparar curvas semanales</td></tr>
+              <tr><td>Cámara termográfica</td><td>IA y mantenimiento</td><td>Detectar temperaturas en bornes y conexiones</td><td>Crear alertas según 50 °C y 70 °C</td></tr>
+              <tr><td>Kit fotovoltaico</td><td>IoT y nube</td><td>Monitorizar potencia y energía solar</td><td>Comparar previsión y producción real</td></tr>
+              <tr><td>Cargador de vehículo eléctrico</td><td>IoT y automatización</td><td>Controlar potencias y horarios</td><td>Usar programación horaria para limitar picos</td></tr>
+              <tr><td>Software CAD/BIM</td><td>Gemelo digital</td><td>Diseñar recorridos y cuadros</td><td>Guardar planos en la nube con control de versiones</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">

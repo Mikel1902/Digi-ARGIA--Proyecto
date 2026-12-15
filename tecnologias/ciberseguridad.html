@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciberseguridad | ARGIA</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="../css/estilos.css?v=2">
+</head>
+<body class="pagina-vacia">
+  <header class="cabecera"><div class="contenedor barra-cabecera">
+    <a class="marca" href="../index.html">ARGIA <span>Conectada</span></a>
+    <button class="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" class="menu" aria-label="Menú principal">
+      <a href="../index.html">Inicio</a><a href="../nube.html">La nube</a><a href="../partes.html">Partes</a><a href="../instalacion-conectada.html">Instalación conectada</a><a class="activo" href="../tecnologias.html">Tecnologías</a><a href="../propuesta.html">Propuesta</a>
+    </nav>
+  </div></header>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube"><div class="contenedor"><p class="etiqueta">Ficha 09</p><h1>Ciberseguridad</h1><p>Proteger equipos conectados, cuentas y datos de una instalación eléctrica.</p></div></section>
+    <section class="bloque-nube"><div class="contenedor rejilla-dos">
+      <article class="tarjeta"><h2>Qué es</h2><p>La ciberseguridad evita accesos no autorizados y protege la disponibilidad de los sistemas.</p><p>Incluye contraseñas robustas, actualizaciones, copias y control de quién puede leer o cambiar datos.</p><p>En instalaciones industriales también protege procesos físicos que pueden afectar a personas y equipos.</p></article>
+      <article class="tarjeta"><h2>Cómo funciona</h2><p>Se combinan cuentas protegidas, cifrado, red segmentada y registros de actividad. Cada usuario recibe solo los permisos necesarios.</p><p>Los dispositivos deben actualizarse y aislarse de redes abiertas cuando sea posible.</p></article>
+      <article class="tarjeta"><h2>Ejemplo en ARGIA</h2><p>Usar cuentas profesionales, verificación en dos pasos y usuarios distintos para técnicos y administración. Publicar solo códigos TEC-01 y datos necesarios.</p></article>
+      <article class="tarjeta"><h2>Ejemplo real y fuente</h2><p><strong>ENISA</strong> publica guías europeas sobre seguridad de sistemas industriales y cadenas de suministro.</p><p><a href="https://www.enisa.europa.eu/topics/critical-information-infrastructures-and-services/transport/energy" target="_blank" rel="noopener">Fuente oficial de ENISA sobre seguridad energética</a>. Aplicación verificada para un contexto europeo.</p></article>
+      <article class="tarjeta"><h3>Ventajas</h3><ul class="lista-nube"><li>Reduce accesos indebidos.</li><li>Ayuda a recuperar datos y configuraciones.</li><li>Da confianza al cliente.</li></ul></article>
+      <article class="tarjeta"><h3>Inconvenientes</h3><ul class="lista-nube inconvenientes"><li>Exige formación y mantenimiento.</li><li>Una contraseña o permiso mal gestionado crea riesgo.</li><li>Bloqueos excesivos pueden ralentizar una avería.</li></ul></article>
+    </div></section>
+    <section class="bloque-nube bloque-nube-suave"><div class="contenedor rejilla-dos">
+      <article class="tarjeta"><h2>Cambio para el electricista</h2><p>El técnico crea usuarios separados, cambia contraseñas iniciales y verifica redes y actualizaciones.</p><p>Necesita leer registros, reconocer intentos fallidos y saber cuándo cerrar una cuenta o aislar un equipo.</p></article>
+      <article class="tarjeta"><h2>Coste y dificultad</h2><p><strong>Dificultad: media.</strong> Estimación propia para ARGIA: 500–2.000 € iniciales en formación, cuentas profesionales y configuración segura. Debe revisarse cada año.</p><p>Fuentes: <a href="https://www.incibe.es/" target="_blank" rel="noopener">INCIBE</a> para buenas prácticas en España y <a href="https://www.enisa.europa.eu/" target="_blank" rel="noopener">ENISA</a> para recomendaciones europeas. Pedir presupuesto antes de comprar licencias.</p></article>
+    </div></section>
+    <section class="bloque-nube"><div class="contenedor"><div class="titulo-seccion"><p>Comprueba lo aprendido</p><h2>Mini-test</h2></div>
+      <form id="test-ciber" class="tarjeta">
+        <fieldset><legend>1. ¿Qué ayuda más a un acceso seguro?</legend><label><input type="radio" name="c1" value="1"> Verificación en dos pasos</label><br><label><input type="radio" name="c1" value="0"> Compartir una cuenta común</label><br><label><input type="radio" name="c1" value="0"> No actualizar</label></fieldset>
+        <fieldset style="margin-top:12px"><legend>2. ¿Qué datos se deben publicar?</legend><label><input type="radio" name="c2" value="1"> Solo los necesarios y códigos públicos</label><br><label><input type="radio" name="c2" value="0"> Nombres y contraseñas</label><br><label><input type="radio" name="c2" value="0"> Todos los documentos internos</label></fieldset>
+        <fieldset style="margin-top:12px"><legend>3. ¿Qué principio limitan los permisos?</legend><label><input type="radio" name="c3" value="1"> Dar solo lo necesario</label><br><label><input type="radio" name="c3" value="0"> Dar permiso total a todos</label><br><label><input type="radio" name="c3" value="0"> Borrar los registros</label></fieldset>
+        <button class="boton-pequeno" type="submit" style="margin-top:14px">Corregir</button><p id="resultado-ciber" class="resultado-retorno"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="pie"><div class="contenedor pie-contenido"><strong>ARGIA Instalaciones Eléctricas S.L.</strong><span>Bizkaia · Desde 2001</span></div></footer>
+  <script src="../js/menu.js"></script>
+  <script>
+    document.querySelector("#test-ciber").addEventListener("submit", function (evento) {
+      evento.preventDefault();
+      var nota = 0;
+      ["c1","c2","c3"].forEach(function (nombre) {
+        var marcada = document.querySelector("input[name="+nombre+"]:checked");
+        if (marcada) nota += Number(marcada.value);
+      });
+      document.querySelector("#resultado-ciber").textContent = "Resultado: " + nota + " / 3";
+    });
+  </script>
+</body>
+</html>

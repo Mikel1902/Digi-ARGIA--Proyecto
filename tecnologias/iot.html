@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT | ARGIA</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="../css/estilos.css?v=2">
+</head>
+<body class="pagina-vacia">
+  <header class="cabecera"><div class="contenedor barra-cabecera">
+    <a class="marca" href="../index.html">ARGIA <span>Conectada</span></a>
+    <button class="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+    <nav id="menu-principal" class="menu" aria-label="Menú principal">
+      <a href="../index.html">Inicio</a><a href="../nube.html">La nube</a><a href="../partes.html">Partes</a><a href="../instalacion-conectada.html">Instalación conectada</a><a class="activo" href="../tecnologias.html">Tecnologías</a><a href="../propuesta.html">Propuesta</a>
+    </nav>
+  </div></header>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube"><div class="contenedor"><p class="etiqueta">Ficha 01</p><h1>Internet de las Cosas (IoT)</h1><p>Conectar medidores y sensores para ver la instalación desde otro lugar.</p></div></section>
+    <section class="bloque-nube"><div class="contenedor rejilla-dos">
+      <article class="tarjeta"><h2>Qué es</h2><p>El IoT une sensores, equipos conectados y servicios informáticos. Los sensores convierten una magnitud física en datos.</p><p>En una instalación eléctrica pueden medir corriente, tensión, potencia y temperatura. Los datos se envían por Internet a una aplicación.</p><p>Permite vigilar muchos cuadros sin visitar todos cada semana.</p></article>
+      <article class="tarjeta"><h2>Cómo funciona</h2><p>Transformador o sonda → analizador → Internet → plataforma nube → técnico en móvil o web.</p><p>El analizador aplica <strong>edge computing</strong> cuando calcula potencia y energía antes de enviar el dato.</p></article>
+      <article class="tarjeta"><h2>Ejemplo en ARGIA</h2><p>Instalar sondas de temperatura y analizadores en el CGBT y CS-FRIO. Si el borne pasa de 50 °C, se programa una revisión; si pasa de 70 °C, se avisa al encargado.</p></article>
+      <article class="tarjeta"><h2>Ejemplo real y fuente</h2><p><strong>Schneider Electric EcoStruxure</strong> ofrece supervisión de energía y datos de instalaciones eléctricas.</p><p><a href="https://www.se.com/es/es/work/products/energ-a-a-segura-y-productiva/monitoring-and-control/" target="_blank" rel="noopener">Fuente oficial de Schneider Electric</a> · Verificable; las soluciones y precios concretos deben pedirse al fabricante.</p></article>
+      <article class="tarjeta"><h3>Ventajas</h3><ul class="lista-nube"><li>Detecta anomalías a distancia.</li><li>Guarda históricos para comparar consumos.</li><li>Permite mantenimiento predictivo.</li></ul></article>
+      <article class="tarjeta"><h3>Inconvenientes</h3><ul class="lista-nube inconvenientes"><li>Necesita Internet y equipos protegidos.</li><li>Genera datos que hay que cuidar.</li><li>La suscripción y el mantenimiento tienen coste.</li></ul></article>
+    </section>
+    <section class="bloque-nube bloque-nube-suave"><div class="contenedor rejilla-dos">
+      <article class="tarjeta"><h2>Cambio para el electricista</h2><p>Además de cablear, el técnico necesitará configurar redes, comprobar sensores y interpretar curvas.</p><p>Nuevas habilidades: redes, ciberseguridad básica, lectura de datos y cierre documentado de alertas.</p></article>
+      <article class="tarjeta"><h2>Coste y dificultad</h2><p><strong>Dificultad: media.</strong> Estimación propia para ARGIA: unos 2.000–5.000 € por cuadro piloto según analizadores, sondas, conectividad y configuración. No es una cotización. El coste exacto se obtiene con presupuesto del fabricante y de la operadora.</p><p>Fuentes: <a href="https://www.iec.ch/" target="_blank" rel="noopener">IEC</a> para normas eléctricas aplicables y <a href="https://www.se.com/" target="_blank" rel="noopener">Schneider Electric</a> para una solución real.</p></article>
+    </div></section>
+    <section class="bloque-nube"><div class="contenedor"><div class="titulo-seccion"><p>Comprueba lo aprendido</p><h2>Mini-test</h2></div>
+      <form id="test-iot" class="tarjeta">
+        <fieldset><legend>1. ¿Qué parte realiza edge computing?</legend><label><input type="radio" name="p1" value="0"> La nube</label><br><label><input type="radio" name="p1" value="1"> El analizador cerca del cuadro</label><br><label><input type="radio" name="p1" value="0"> La hoja de cálculo</label></fieldset>
+        <fieldset style="margin-top:12px"><legend>2. ¿Qué umbral amarillo usa ARGIA?</legend><label><input type="radio" name="p2" value="0"> 30 °C</label><br><label><input type="radio" name="p2" value="1"> 50 °C</label><br><label><input type="radio" name="p2" value="0"> 80 °C</label></fieldset>
+        <fieldset style="margin-top:12px"><legend>3. ¿Qué mide un sensor IoT eléctrico?</legend><label><input type="radio" name="p3" value="1"> Corriente, tensión o temperatura</label><br><label><input type="radio" name="p3" value="0"> Solo el nombre del técnico</label><br><label><input type="radio" name="p3" value="0"> Solo el color de la pared</label></fieldset>
+        <button class="boton-pequeno" type="submit" style="margin-top:14px">Corregir</button><p id="resultado-iot" class="resultado-retorno"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="pie"><div class="contenedor pie-contenido"><strong>ARGIA Instalaciones Eléctricas S.L.</strong><span>Bizkaia · Desde 2001</span></div></footer>
+  <script src="../js/menu.js"></script>
+  <script>
+    document.querySelector("#test-iot").addEventListener("submit", function (evento) {
+      evento.preventDefault();
+      var nota = 0;
+      ["p1","p2","p3"].forEach(function (nombre) {
+        var marcada = document.querySelector("input[name="+nombre+"]:checked");
+        if (marcada) nota += Number(marcada.value);
+      });
+      document.querySelector("#resultado-iot").textContent = "Resultado: " + nota + " / 3";
+    });
+  </script>
+</body>
+</html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Propuesta | ARGIA</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="./css/estilos.css?v=2">
 </head>
 <body class="pagina-vacia">
   <header class="cabecera">
@@ -25,8 +25,107 @@
     </div>
   </header>
 
-  <main class="contenido-vacio">
-    <h1>Propuesta</h1>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube">
+      <div class="contenedor"><p class="etiqueta">Plan de inversión</p><h1>Propuesta de digitalización</h1><p>Prioridades razonadas para ARGIA y la panadería, con costes estimados y retorno.</p></div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Problemas detectados</p><h2>Qué debe resolver el plan</h2></div>
+        <div class="rejilla-tres">
+          <article class="tarjeta"><h3>Partes en papel</h3><p>Se pierde tiempo y la facturación llega tarde.</p></article>
+          <article class="tarjeta"><h3>Estado de intervenciones</h3><p>La oficina no sabe quién está en cada cliente ni qué queda abierto.</p></article>
+          <article class="tarjeta"><h3>Averías sorprendentes</h3><p>El borne de L2 falló después de superar 50 °C y 70 °C.</p></article>
+          <article class="tarjeta"><h3>Coste energético</h3><p>El CGBT supera 80 kW y mantiene factor medio de 0,844.</p></article>
+          <article class="tarjeta"><h3>Formación digital</h3><p>La plantilla necesita aprender a usar datos, nube y alertas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Tecnologías prioritarias</p><h2>Tres inversiones y su justificación</h2></div>
+        <div class="rejilla-tres">
+          <article class="tarjeta"><h3>1 · IoT y analítica</h3><p><strong>Resuelve:</strong> averías y consumo. <strong>Por qué primero:</strong> usa datos ya registrados, se instala en unos cuadros piloto y muestra impacto rápido. Su alarma habría cambiado el diseño correctivo por predictivo.</p></article>
+          <article class="tarjeta"><h3>2 · Nube y ciberseguridad</h3><p><strong>Resuelve:</strong> partes, permisos y copias. <strong>Por qué segundo:</strong> evita que la solución IoT sea una colección de datos inaccesibles y protege datos y cuentas.</p></article>
+          <article class="tarjeta"><h3>3 · IA ligera</h3><p><strong>Resuelve:</strong> patrones de consumo y termografías. <strong>Por qué después:</strong> necesita datos fiables y una base IoT implantada; no conviene comprarla antes de medir.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Plan por fases</p><h2>Coste, impacto y facilidad</h2></div>
+        <div class="linea-tiempo">
+          <article class="fase"><h3>Fase 1 · 0–3 meses</h3><p>Partes digitales, QR, formación básica y piloto IoT en la panadería. Es lo más fácil y más cercano a los problemas actuales.</p></article>
+          <article class="fase"><h3>Fase 2 · 3–12 meses</h3><p>Instalar sondas y analizadores en clientes prioritarios, unificar nube, alertas y ciberseguridad. Se incorpora mantenimiento predictivo.</p></article>
+          <article class="fase"><h3>Fase 3 · más de 1 año</h3><p>Analítica avanzada e IA, BIM/gemelo digital y automatismos de carga cuando haya suficiente histórico y procesos definidos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Calculadora</p><h2>Meses de retorno</h2></div>
+        <div class="rejilla-dos">
+          <div class="tarjeta">
+            <label class="campo">Inversión (€)
+              <input id="inversion" type="number" min="0" step="1" value="3000">
+            </label>
+            <label class="campo" style="margin-top:12px">Ahorro mensual (€)
+              <input id="ahorro" type="number" min="0" step="1" value="500">
+            </label>
+            <button id="calcular-retorno" class="boton-pequeno" type="button" style="margin-top:14px">Calcular</button>
+            <div id="resultado-retorno" class="resultado-retorno">Resultado</div>
+          </div>
+          <article class="tarjeta">
+            <h3>Ejemplo de sondas en varios cuadros</h3>
+            <p>Estimación conservadora: reparación urgente 1.200 €, género perdido 4.500 € y atención al cliente 800 €. Coste total aproximado: <strong>6.500 €</strong> por avería grave. Con una inversión piloto de <strong>3.000 €</strong> y ahorro mensual preventivo de <strong>500 €</strong>, el retorno sería <strong>6 meses</strong>.</p>
+            <p>La cifra del género no sustituye una factura real: es una estimación propia que debe ajustarse al cliente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Panadería</p><h2>Recomendaciones de prioridad</h2></div>
+        <div class="rejilla-tres">
+          <article class="tarjeta"><h3>1 · Medir y alertar</h3><p>Instalar sondas de borne y alertas a 50 °C y 70 °C. Es la acción que habría permitido anticipar el fallo.</p></article>
+          <article class="tarjeta"><h3>2 · Corregir factor de potencia</h3><p>Estudiar compensación con condensadores y verificar armónico y carga antes de dimensionar. El promedio 0,844 es bajo.</p></article>
+          <article class="tarjeta"><h3>3 · Ordenar arranque</h3><p>Escalonar hornos y amasadoras a las 04:00. Evita que 13 registros superen temporalmente los 80 kW.</p></article>
+          <article class="tarjeta"><h3>4 · Apagar espera</h3><p>Programar iluminación, auxiliares y equipos fuera de producción sin desconectar cámaras ni seguridad.</p></article>
+          <article class="tarjeta"><h3>5 · Valorar fotovoltaica</h3><p>Tras conocer curvas diarias, estudiar autoconsumo con autoconsumo fotovoltaico y batería solo si el análisis demuestra ahorro.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Nube o servidor propio</p><h2>Comparación para los datos</h2></div>
+        <div class="tabla-contenedor">
+          <table class="tabla-servicios"><thead><tr><th>Aspecto</th><th>Nube</th><th>Servidor propio</th></tr></thead><tbody>
+            <tr><td>Coste inicial</td><td>Menor al comenzar; suscripción o uso continuado</td><td>Mayor: servidor, licencias y red</td></tr>
+            <tr><td>Mantenimiento</td><td>Actualiza el proveedor; se configuran permisos</td><td>ARGIA mantiene hardware, sistemas y fallos</td></tr>
+            <tr><td>Seguridad</td><td>Buenas opciones si se aplica cifrado y 2FA</td><td>Mayor control, pero requiere expertos y políticas</td></tr>
+            <tr><td>Acceso desde obra</td><td>Muy bueno con Internet y móvil</td><td>Necesita VPN o configuración externa</td></tr>
+            <tr><td>Copias</td><td>Proveedor y copia local/exportación propias</td><td>ARGIA debe diseñar y probar copias</td></tr>
+          </tbody></table>
+        </div>
+        <p class="introduccion-nube" style="margin-top:16px"><strong>Recomendación:</strong> nube administrada por su proveedor, con exportación periódica y cuentas de técnico separadas. No usar servidor propio hasta que el volumen justifique contratar mantenimiento.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube">
+      <div class="contenedor">
+        <div class="titulo-seccion"><p>Riesgos y personas</p><h2>Una propuesta completa</h2></div>
+        <div class="rejilla-dos">
+          <article class="tarjeta"><h3>Ciberseguridad y Internet</h3><p>Riesgos: credenciales débiles, equipos sin actualizar y pérdida de conexión. Mitigación: 2FA, red separada, copias, alertas locales y procedimiento sin Internet.</p></article>
+          <article class="tarjeta"><h3>Formación concreta</h3><p>Curso interno de 8 horas: nube, datos básicos, códigos QR, ciberseguridad y alerta de bornes. Cada técnico practica 2 partes desde el móvil y una revisión de la plataforma.</p></article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
@@ -40,5 +139,6 @@
   </footer>
 
   <script src="js/menu.js"></script>
+  <script src="js/propuesta.js"></script>
 </body>
 </html>
