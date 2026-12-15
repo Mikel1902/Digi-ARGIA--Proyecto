@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Partes | ARGIA</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="./css/estilos.css?v=2">
 </head>
 <body class="pagina-vacia">
   <header class="cabecera">
@@ -25,8 +25,100 @@
     </div>
   </header>
 
-  <main class="contenido-vacio">
-    <h1>Partes de intervención</h1>
+  <main class="pagina-contenido">
+    <section class="cabecera-nube">
+      <div class="contenedor">
+        <p class="etiqueta">Trabajo compartido</p>
+        <h1>Partes de intervención</h1>
+        <p>El técnico registra el trabajo desde el móvil y la oficina consulta el historial al momento.</p>
+      </div>
+    </section>
+
+    <section class="bloque-nube" id="registrar">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Registro rápido</p>
+          <h2>Escanea, registra y comparte</h2>
+        </div>
+        <div class="rejilla-dos">
+          <div>
+            <form id="formulario-parte" class="tarjeta">
+              <div class="fila-formulario">
+                <label class="campo">Código de técnico
+                  <select id="tecnico" required>
+                    <option value="">Selecciona</option>
+                    <option>TEC-01</option><option>TEC-02</option><option>TEC-03</option><option>TEC-04</option><option>TEC-05</option>
+                  </select>
+                </label>
+                <label class="campo">Cliente
+                  <select id="cliente" required>
+                    <option value="">Selecciona</option>
+                    <option>Panadería Industrial Gorbeia</option>
+                    <option>Comunidad de vecinos Indautxu 12</option>
+                    <option>Talleres Zubiaur</option>
+                    <option>Colegio San Fermín</option>
+                    <option>Bodega Txakoli Arratia</option>
+                    <option>Oficinas Abando Center</option>
+                  </select>
+                </label>
+              </div>
+              <div class="fila-formulario" style="margin-top:12px">
+                <label class="campo">Tipo de intervención
+                  <select id="tipo" required>
+                    <option>Instalación nueva</option><option>Mantenimiento preventivo</option><option>Avería</option>
+                    <option>Revisión / inspección</option><option>Boletín / certificado</option>
+                  </select>
+                </label>
+                <label class="campo">Horas
+                  <input id="horas" type="number" min="0" step="0.5" required>
+                </label>
+              </div>
+              <label class="campo" style="margin-top:12px">Material utilizado
+                <input id="material" type="text" required>
+              </label>
+              <label class="campo" style="margin-top:12px">¿Trabajo terminado?
+                <select id="terminado" required><option>Sí</option><option>No</option></select>
+              </label>
+              <label class="campo" style="margin-top:12px">Observaciones
+                <input id="observaciones" type="text">
+              </label>
+              <button class="boton-pequeno" type="submit" style="margin-top:14px">Registrar parte</button>
+              <p id="mensaje-parte" class="mensaje" style="display:none"></p>
+            </form>
+          </div>
+          <div>
+            <div class="qr-etiqueta">
+              <strong>ARGIA · Cuadro eléctrico</strong>
+              <div id="qr-parte" class="qr-codigo"></div>
+              <span>Técnico: escanea para registrar tu intervención</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque-nube bloque-nube-suave">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p>Historial</p>
+          <h2>Últimos partes de intervención</h2>
+        </div>
+        <div class="rejilla-estadisticas">
+          <article class="estadistica"><span>Partes hoy</span><strong id="partes-hoy">—</strong></article>
+          <article class="estadistica"><span>Horas totales</span><strong id="horas-totales">—</strong></article>
+          <article class="estadistica"><span>Sin terminar</span><strong id="partes-abiertas">—</strong></article>
+          <article class="estadistica"><span>Tipos de trabajo</span><strong id="tipos-trabajo">—</strong></article>
+        </div>
+        <button id="actualizar-partes" class="boton-pequeno" type="button">Actualizar datos</button>
+        <p id="mensaje-partes" class="mensaje" style="display:none"></p>
+        <div class="tabla-contenedor" style="margin-top:16px">
+          <table class="tabla-servicios">
+            <thead><tr><th>Fecha</th><th>Técnico</th><th>Cliente</th><th>Tipo</th><th>Horas</th><th>Material</th><th>Estado</th></tr></thead>
+            <tbody id="tabla-partes"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
@@ -40,5 +132,8 @@
   </footer>
 
   <script src="js/menu.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="js/partes.js"></script>
 </body>
 </html>
